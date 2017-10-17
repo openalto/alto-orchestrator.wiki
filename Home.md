@@ -23,8 +23,8 @@
           "description": "The id of the task",
           "type": "integer"
         },
-        "transferes": {
-          "description": "The transferes of the task",
+        "transfers": {
+          "description": "The transfers of the task",
           "type": "array",
           "uniqueItems": true,
           "minItems": 0,
@@ -62,6 +62,6 @@
           }
         }
       },
-      "required": ["id", "transferes"]
+      "required": ["id", "transfers"]
     }
     ```
