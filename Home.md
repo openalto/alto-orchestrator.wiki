@@ -2,6 +2,8 @@
 
 ### Orchestrator API
 
+The schema in this wiki may be behind the latest.
+
 For updated schema, please refer to [here](https://github.com/openalto/alto-orchestrator/tree/orchestrator-alive-http/alto/unicorn/schema)
 
 * Register to orchestrator: `/register`
